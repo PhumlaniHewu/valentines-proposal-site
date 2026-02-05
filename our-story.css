@@ -1,0 +1,39 @@
+body {
+  font-family: poppins, sans-serif;
+  background-color: #ffe6e6;
+  color: #800000;
+  text-align: center;
+  padding: 20px;
+}
+h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+h3 {
+  font-size: 1.5em;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+.our-images img {
+  width: 200px;
+  height: auto;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.our-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.our-images p {
+  font-family: poppins, sans-serif;
+  font-weight: 500;
+  font-size: 1.2em;
+  margin: 10px 0 5px 0;
+}
